@@ -1,0 +1,239 @@
+{
+ "version": 1,
+ "rule_sets": [
+  {
+   "apply_all": 0,
+   "primary_key": "pa_size",
+   "primary_label": "Size",
+   "secondary_key": "",
+   "secondary_label": "",
+   "size_mode": "letter",
+   "primary_sizes": [],
+   "secondary_sizes": [],
+   "id": "ml-bottoms",
+   "name": "Pants (letter sizes)",
+   "category_names": [
+    "Normal Pants SC",
+    "Baggy pants SC"
+   ],
+   "ask_shoulders": 0,
+   "letter_map": [
+    [
+     32,
+     "S",
+     "Small"
+    ],
+    [
+     34,
+     "M",
+     "Medium"
+    ],
+    [
+     36,
+     "L",
+     "Large"
+    ],
+    [
+     38,
+     "XL",
+     "Extra Large"
+    ],
+    [
+     40,
+     "2XL",
+     "2XL"
+    ],
+    [
+     999,
+     "3XL",
+     "3XL"
+    ]
+   ],
+   "letter_chart_name": "Normal Pants",
+   "letter_col": 2
+  },
+  {
+   "apply_all": 0,
+   "primary_key": "pa_size",
+   "primary_label": "Size",
+   "secondary_key": "",
+   "secondary_label": "",
+   "size_mode": "letter",
+   "primary_sizes": [],
+   "secondary_sizes": [],
+   "id": "ml-joggers",
+   "name": "Everyday joggers (letter sizes)",
+   "category_names": [
+    "Everyday Comfort Joggers"
+   ],
+   "ask_shoulders": 0,
+   "letter_map": [
+    [
+     34,
+     "S",
+     "Small"
+    ],
+    [
+     35.5,
+     "M",
+     "Medium"
+    ],
+    [
+     37.5,
+     "L",
+     "Large"
+    ],
+    [
+     39.5,
+     "XL",
+     "Extra Large"
+    ],
+    [
+     42,
+     "2XL",
+     "2XL"
+    ],
+    [
+     999,
+     "3XL",
+     "3XL"
+    ]
+   ],
+   "letter_chart_name": "Everyday joggers",
+   "letter_col": 2
+  },
+  {
+   "apply_all": 0,
+   "primary_key": "pa_size",
+   "primary_label": "Size",
+   "secondary_key": "",
+   "secondary_label": "",
+   "size_mode": "letter",
+   "primary_sizes": [],
+   "secondary_sizes": [],
+   "id": "ml-shorts",
+   "name": "Shorts (letter sizes)",
+   "category_names": [
+    "Shorts"
+   ],
+   "ask_shoulders": 0,
+   "letter_map": [
+    [
+     32,
+     "S",
+     "Small"
+    ],
+    [
+     34,
+     "M",
+     "Medium"
+    ],
+    [
+     36,
+     "L",
+     "Large"
+    ],
+    [
+     38,
+     "XL",
+     "Extra Large"
+    ],
+    [
+     999,
+     "2XL",
+     "2XL"
+    ]
+   ],
+   "letter_chart_name": "Shorts",
+   "letter_col": 2
+  },
+  {
+   "apply_all": 0,
+   "primary_key": "pa_size",
+   "primary_label": "Size",
+   "secondary_key": "",
+   "secondary_label": "",
+   "size_mode": "letter",
+   "primary_sizes": [],
+   "secondary_sizes": [],
+   "estimate": "chest",
+   "chest": {
+    "base": 19,
+    "bmi": 0.8,
+    "height": 0.1,
+    "ease": 4
+   },
+   "letter_tol": 0.5,
+   "ask_shoulders": 1,
+   "age_rules": [],
+   "stomach": {
+    "flat": 0,
+    "average": 0,
+    "fuller": 1.5
+   },
+   "shoulders": {
+    "narrow": -1,
+    "average": 0,
+    "broad": 1.5
+   },
+   "fit": {
+    "slim": -2,
+    "regular": 0,
+    "relaxed": 2
+   },
+   "letter_col": 3,
+   "letter_map": [],
+   "id": "ml-shirts",
+   "name": "Shirts - Normal Size (chest estimate)",
+   "category_names": [
+    "Short Sleeve Shirt SC",
+    "Normal Long Sleeve Shirt SC"
+   ],
+   "letter_chart_name": "Short Sleeve Shirt (Normal Size)"
+  },
+  {
+   "apply_all": 0,
+   "primary_key": "pa_size",
+   "primary_label": "Size",
+   "secondary_key": "",
+   "secondary_label": "",
+   "size_mode": "letter",
+   "primary_sizes": [],
+   "secondary_sizes": [],
+   "estimate": "chest",
+   "chest": {
+    "base": 19,
+    "bmi": 0.8,
+    "height": 0.1,
+    "ease": 4
+   },
+   "letter_tol": 0.5,
+   "ask_shoulders": 1,
+   "age_rules": [],
+   "stomach": {
+    "flat": 0,
+    "average": 0,
+    "fuller": 1.5
+   },
+   "shoulders": {
+    "narrow": -1,
+    "average": 0,
+    "broad": 1.5
+   },
+   "fit": {
+    "slim": -2,
+    "regular": 0,
+    "relaxed": 2
+   },
+   "letter_col": 3,
+   "letter_map": [],
+   "id": "ml-shirts-oversized",
+   "name": "Shirts - Oversized (chest estimate)",
+   "category_names": [
+    "Oversize Long Sleeve Shirt SC",
+    "Oversized Shirt SC"
+   ],
+   "letter_chart_name": "Short Sleeve Shirt (Oversized)"
+  }
+ ]
+}

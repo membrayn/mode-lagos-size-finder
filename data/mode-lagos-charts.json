@@ -1,0 +1,598 @@
+{
+ "version": 2,
+ "charts": [
+  {
+   "name": "Short Sleeve Shirt (Normal Size)",
+   "title": "Short Sleeve Shirt Size Guide (Normal Size)",
+   "category_names": [
+    "Short Sleeve Shirt SC"
+   ],
+   "apply_all": 0,
+   "table": [
+    [
+     "Size",
+     "Sleeve",
+     "Chest",
+     "Neck",
+     "Length"
+    ],
+    [
+     "S",
+     "17½",
+     "40",
+     "15",
+     "27"
+    ],
+    [
+     "M",
+     "19",
+     "43",
+     "16",
+     "28"
+    ],
+    [
+     "L",
+     "20½",
+     "46",
+     "17",
+     "29"
+    ],
+    [
+     "XL",
+     "22",
+     "49",
+     "18",
+     "30"
+    ],
+    [
+     "2XL",
+     "23½",
+     "52",
+     "19",
+     "31"
+    ],
+    [
+     "3XL",
+     "25",
+     "55",
+     "20",
+     "32"
+    ]
+   ],
+   "match_col": 1,
+   "image_id": 0,
+   "measure_text": "",
+   "fit_label": "",
+   "fit_pos": 0,
+   "fit_ends": [
+    "Small",
+    "Normal",
+    "Large"
+   ],
+   "note": "All measurements are in inches. If you are between sizes, size up."
+  },
+  {
+   "name": "Everyday joggers",
+   "title": "Everyday Joggers Size Guide",
+   "category_names": [
+    "Everyday Comfort Joggers"
+   ],
+   "apply_all": 0,
+   "table": [
+    [
+     "Sizes",
+     "Waist",
+     "Thigh",
+     "Length"
+    ],
+    [
+     "S",
+     "32 - 36",
+     "26",
+     "41"
+    ],
+    [
+     "M",
+     "34 - 37",
+     "27",
+     "42"
+    ],
+    [
+     "L",
+     "36 - 39",
+     "29",
+     "43"
+    ],
+    [
+     "XL",
+     "38 - 41",
+     "30",
+     "45"
+    ],
+    [
+     "2XL",
+     "40 - 44",
+     "31",
+     "45"
+    ],
+    [
+     "3XL",
+     "42 - 45",
+     "33",
+     "45"
+    ]
+   ],
+   "match_col": 1,
+   "image_id": 0,
+   "measure_text": "",
+   "fit_label": "",
+   "fit_pos": 0,
+   "fit_ends": [
+    "Small",
+    "Normal",
+    "Large"
+   ],
+   "note": "All measurements are in inches. If you are between sizes, size up."
+  },
+  {
+   "name": "Unassigned: waist / thigh / length 41",
+   "title": "Size Guide",
+   "category_names": [],
+   "apply_all": 0,
+   "table": [
+    [
+     "Size",
+     "Waist",
+     "Thigh",
+     "Length"
+    ],
+    [
+     "S",
+     "32",
+     "24",
+     "41"
+    ],
+    [
+     "M",
+     "34",
+     "26",
+     "41"
+    ],
+    [
+     "L",
+     "36",
+     "28",
+     "41"
+    ],
+    [
+     "XL",
+     "38",
+     "30",
+     "41"
+    ],
+    [
+     "2XL",
+     "40",
+     "32",
+     "41"
+    ],
+    [
+     "3XL",
+     "42",
+     "33",
+     "41"
+    ]
+   ],
+   "match_col": 1,
+   "image_id": 0,
+   "measure_text": "",
+   "fit_label": "",
+   "fit_pos": 0,
+   "fit_ends": [
+    "Small",
+    "Normal",
+    "Large"
+   ],
+   "note": "All measurements are in inches. If you are between sizes, size up."
+  },
+  {
+   "name": "Long Sleeve Shirt (Oversized)",
+   "title": "Oversized Long Sleeve Shirt Size Guide",
+   "category_names": [
+    "Oversize Long Sleeve Shirt SC"
+   ],
+   "apply_all": 0,
+   "table": [
+    [
+     "Size",
+     "Sleeve",
+     "Chest",
+     "Neck",
+     "Length"
+    ],
+    [
+     "S",
+     "33½",
+     "43",
+     "15½",
+     "28"
+    ],
+    [
+     "M",
+     "35",
+     "46",
+     "16½",
+     "29"
+    ],
+    [
+     "L",
+     "36½",
+     "49",
+     "17½",
+     "30"
+    ],
+    [
+     "XL",
+     "38",
+     "52",
+     "18½",
+     "31"
+    ],
+    [
+     "2XL",
+     "39½",
+     "55",
+     "19½",
+     "32"
+    ],
+    [
+     "3XL",
+     "40",
+     "58",
+     "20½",
+     "33"
+    ]
+   ],
+   "match_col": 1,
+   "image_id": 0,
+   "measure_text": "",
+   "fit_label": "",
+   "fit_pos": 0,
+   "fit_ends": [
+    "Small",
+    "Normal",
+    "Large"
+   ],
+   "note": "All measurements are in inches. If you are between sizes, size up."
+  },
+  {
+   "name": "Long Sleeve Shirt (Normal Size)",
+   "title": "Long Sleeve Shirt Size Guide",
+   "category_names": [
+    "Normal Long Sleeve Shirt SC"
+   ],
+   "apply_all": 0,
+   "table": [
+    [
+     "Size",
+     "Sleeve",
+     "Chest",
+     "Neck",
+     "Length"
+    ],
+    [
+     "S",
+     "33½",
+     "40",
+     "14½",
+     "29"
+    ],
+    [
+     "M",
+     "35",
+     "43",
+     "15½",
+     "30"
+    ],
+    [
+     "L",
+     "36½",
+     "46",
+     "16½",
+     "31"
+    ],
+    [
+     "XL",
+     "38",
+     "49",
+     "17½",
+     "32"
+    ],
+    [
+     "2XL",
+     "39½",
+     "52",
+     "18½",
+     "33"
+    ],
+    [
+     "3XL",
+     "41",
+     "55",
+     "19½",
+     "34"
+    ]
+   ],
+   "match_col": 1,
+   "image_id": 0,
+   "measure_text": "",
+   "fit_label": "",
+   "fit_pos": 0,
+   "fit_ends": [
+    "Small",
+    "Normal",
+    "Large"
+   ],
+   "note": "All measurements are in inches. If you are between sizes, size up."
+  },
+  {
+   "name": "Short Sleeve Shirt (Oversized)",
+   "title": "Short Sleeve Shirt Size Guide (Oversized)",
+   "category_names": [
+    "Oversized Shirt SC"
+   ],
+   "apply_all": 0,
+   "table": [
+    [
+     "Size",
+     "Sleeve",
+     "Chest",
+     "Neck",
+     "Length"
+    ],
+    [
+     "S",
+     "20½",
+     "43",
+     "15½",
+     "27"
+    ],
+    [
+     "M",
+     "22",
+     "46",
+     "16½",
+     "28"
+    ],
+    [
+     "L",
+     "23½",
+     "49",
+     "17½",
+     "29"
+    ],
+    [
+     "XL",
+     "25",
+     "52",
+     "18½",
+     "30"
+    ],
+    [
+     "2XL",
+     "26½",
+     "55",
+     "19½",
+     "31"
+    ],
+    [
+     "3XL",
+     "28",
+     "58",
+     "20½",
+     "32"
+    ]
+   ],
+   "match_col": 1,
+   "image_id": 0,
+   "measure_text": "",
+   "fit_label": "",
+   "fit_pos": 0,
+   "fit_ends": [
+    "Small",
+    "Normal",
+    "Large"
+   ],
+   "note": "All measurements are in inches. If you are between sizes, size up."
+  },
+  {
+   "name": "Shorts",
+   "title": "Shorts Size Guide",
+   "category_names": [
+    "Shorts"
+   ],
+   "apply_all": 0,
+   "table": [
+    [
+     "Size",
+     "Waist",
+     "Thigh",
+     "Knee",
+     "Length"
+    ],
+    [
+     "S",
+     "32",
+     "26",
+     "26",
+     "19"
+    ],
+    [
+     "M",
+     "34",
+     "28",
+     "28",
+     "19"
+    ],
+    [
+     "L",
+     "36",
+     "30",
+     "30",
+     "20"
+    ],
+    [
+     "XL",
+     "38",
+     "32",
+     "32½",
+     "21"
+    ],
+    [
+     "2XL",
+     "40",
+     "32½",
+     "33",
+     "22"
+    ]
+   ],
+   "match_col": 1,
+   "image_id": 0,
+   "measure_text": "",
+   "fit_label": "",
+   "fit_pos": 0,
+   "fit_ends": [
+    "Small",
+    "Normal",
+    "Large"
+   ],
+   "note": "All measurements are in inches. If you are between sizes, size up."
+  },
+  {
+   "name": "Normal Pants",
+   "title": "Pants Size Guide",
+   "category_names": [
+    "Normal Pants SC"
+   ],
+   "apply_all": 0,
+   "table": [
+    [
+     "Size",
+     "Waist",
+     "Thigh",
+     "Length"
+    ],
+    [
+     "S",
+     "32",
+     "24",
+     "43"
+    ],
+    [
+     "M",
+     "34",
+     "26",
+     "44"
+    ],
+    [
+     "L",
+     "36",
+     "28",
+     "45"
+    ],
+    [
+     "XL",
+     "38",
+     "30",
+     "45"
+    ],
+    [
+     "2XL",
+     "40",
+     "32",
+     "46"
+    ],
+    [
+     "3XL",
+     "42",
+     "33",
+     "46"
+    ]
+   ],
+   "match_col": 1,
+   "image_id": 0,
+   "measure_text": "",
+   "fit_label": "",
+   "fit_pos": 0,
+   "fit_ends": [
+    "Small",
+    "Normal",
+    "Large"
+   ],
+   "note": "All measurements are in inches. If you are between sizes, size up."
+  },
+  {
+   "name": "Baggy Pants",
+   "title": "Baggy Pants Size Guide",
+   "category_names": [
+    "Baggy pants SC"
+   ],
+   "apply_all": 0,
+   "table": [
+    [
+     "Size",
+     "Waist",
+     "Thigh",
+     "Length"
+    ],
+    [
+     "S",
+     "32",
+     "27",
+     "43"
+    ],
+    [
+     "M",
+     "34",
+     "29",
+     "44"
+    ],
+    [
+     "L",
+     "36",
+     "31",
+     "45"
+    ],
+    [
+     "XL",
+     "38",
+     "33",
+     "45"
+    ],
+    [
+     "2XL",
+     "40",
+     "35",
+     "46"
+    ],
+    [
+     "3XL",
+     "42",
+     "35",
+     "46"
+    ]
+   ],
+   "match_col": 1,
+   "image_id": 0,
+   "measure_text": "",
+   "fit_label": "",
+   "fit_pos": 0,
+   "fit_ends": [
+    "Small",
+    "Normal",
+    "Large"
+   ],
+   "note": "All measurements are in inches. If you are between sizes, size up."
+  }
+ ]
+}
